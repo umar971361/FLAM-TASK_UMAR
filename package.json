@@ -1,0 +1,29 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "A CLI-driven background job queue system with persistence, workers, retries, and DLQ",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "queuectl": "./bin/queuectl.js"
+  },
+  "scripts": {
+    "start": "node bin/queuectl.js",
+    "test": "node test/integration-test.js",
+    "worker": "node bin/queuectl.js worker start",
+    "build": "echo 'Build complete - no build step required for Node.js project'"
+  },
+  "keywords": [
+    "queue",
+    "job",
+    "worker",
+    "cli",
+    "background-jobs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^9.2.2",
+    "commander": "^11.1.0"
+  }
+}
